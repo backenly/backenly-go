@@ -1,0 +1,26 @@
+# build output
+bin/
+*.exe
+*.test
+*.out
+
+# workspace files
+go.work
+go.work.sum
+
+# coverage
+coverage.*
+
+# env and secrets (never commit real values; only *.example may be tracked)
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+
+# editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
